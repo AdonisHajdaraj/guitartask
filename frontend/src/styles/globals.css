@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+header, footer {
+  background: #222;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+.brand-card, .model-card {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  cursor: pointer;
+  text-align: center;
+  transition: transform 0.2s;
+}
+.brand-card:hover, .model-card:hover {
+  transform: scale(1.05);
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+.tabs button {
+  margin: 0 5px;
+  padding: 0.5rem 1rem;
+}
